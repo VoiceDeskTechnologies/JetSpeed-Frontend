@@ -86,7 +86,11 @@
 .portal{height:100vh;height:100dvh;min-height:0}
 .portal-side{flex:0 0 245px;height:100%;min-height:0;overflow:hidden}
 .portal-side-top,.portal-label,.portal-side-actions{flex-shrink:0}
-.portal-side-nav{display:flex;flex-direction:column;gap:5px;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.portal-side-nav{display:flex;flex-direction:column;gap:5px;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#6b7e9a var(--navy)}
+.portal-side-nav::-webkit-scrollbar{width:7px}
+.portal-side-nav::-webkit-scrollbar-track{background:var(--navy)}
+.portal-side-nav::-webkit-scrollbar-thumb{background:#6b7e9a;border-radius:8px}
+.portal-side-nav::-webkit-scrollbar-button{display:none}
 .portal-side-nav button,.portal-side-actions button{width:100%;flex-shrink:0}
 .portal-side-actions{display:flex;flex-direction:column;gap:5px}
 .portal-side .back-link,.portal-side .portal-logout{margin-top:0}
