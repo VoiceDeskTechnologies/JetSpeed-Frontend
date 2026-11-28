@@ -84,11 +84,12 @@
 @media(max-width:650px){.template-invoice_reminder{right:16px;bottom:16px;width:calc(100vw - 32px);max-height:calc(100vh - 32px);padding:24px 20px}.template-invoice_reminder h2{font-size:23px}.announcement-popup .invoice-reminder-copy{font-size:14px}.announcement-invoice-cta{font-size:15px}}
 
 .portal{height:100vh;height:100dvh;min-height:0}
-.portal-side{flex:0 0 245px;height:100%;min-height:0;overflow-y:auto;overscroll-behavior:contain}
-.portal-side>button{flex-shrink:0}
-.portal-side .back-link,.portal-side .portal-logout{position:sticky;background:var(--navy);z-index:1}
-.portal-side .back-link{bottom:49px}
-.portal-side .portal-logout{bottom:0;margin-top:0}
+.portal-side{flex:0 0 245px;height:100%;min-height:0;overflow:hidden}
+.portal-side-top,.portal-label,.portal-side-actions{flex-shrink:0}
+.portal-side-nav{display:flex;flex-direction:column;gap:5px;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.portal-side-nav button,.portal-side-actions button{width:100%;flex-shrink:0}
+.portal-side-actions{display:flex;flex-direction:column;gap:5px}
+.portal-side .back-link,.portal-side .portal-logout{margin-top:0}
 .portal-main{height:100%;min-height:0;max-height:none;overflow-y:auto}
 @media(max-width:760px){.portal-side{position:fixed;bottom:auto;height:100vh;height:100dvh;min-height:0}.portal-main{height:100%;min-height:0;max-height:none}}
 @media(max-width:620px){
