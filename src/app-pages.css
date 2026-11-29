@@ -107,3 +107,4 @@
   .auth-page .signup-fields label:nth-child(7),.auth-page .signup-fields label:nth-child(8){grid-column:auto}
   .auth-page .signup-fields label{min-width:0}
 }
+.notification-heading{align-items:center;gap:8px}.notification-heading .text-button{margin-left:auto;font-size:11px;font-weight:700;color:var(--orange)}
